@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101916">
+<title>The Production Delay Prevention Checklist</title>
+<style>
+:root{--ink:#17211d;--muted:#66736d;--paper:#f5f4ef;--white:#fffefa;--green:#b7f36b;--line:#dce1d9;--deep:#101916;--orange:#ef8b53}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.top{background:var(--deep);color:#edf2ec;padding:15px 0;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.topin{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;letter-spacing:.08em}.brand b{color:var(--green)}.top span:last-child{color:#a9b8af}
+.hero{background:var(--deep);color:#f6f7f1;padding:76px 0 84px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #405047;border-radius:50%;right:-70px;top:-120px;box-shadow:0 0 0 38px #101916,0 0 0 39px #33443a,0 0 0 85px #101916,0 0 0 86px #29382f;opacity:.6;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative;z-index:1}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6.4vw,76px);line-height:.99;letter-spacing:-.055em;margin:20px 0 24px;max-width:680px}.hero h1 em{color:var(--green);font-style:normal}.hero p{color:#bdc8c0;font-size:18px;max-width:570px;margin:0 0 30px}.button{display:inline-flex;align-items:center;gap:12px;background:var(--green);color:#142018;text-decoration:none;padding:15px 20px;font-weight:800;border-radius:3px;transition:transform .18s,background .18s}.button:hover{transform:translateY(-2px);background:#c8ff83}.micro{color:#93a198;font-size:12px;margin-top:13px}
+.panel{background:#1a2620;border:1px solid #34443a;border-radius:8px;padding:26px;box-shadow:0 28px 70px #0004}.panel-top{display:flex;justify-content:space-between;align-items:center;color:#aab8ae;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.live{color:var(--green)}.panel h2{font-size:20px;margin:22px 0 18px}.signal{display:flex;gap:13px;padding:15px 0;border-top:1px solid #334139;color:#dbe2dc;font-size:14px}.dot{width:8px;height:8px;border-radius:50%;background:var(--orange);margin-top:7px;flex:none}.panel-foot{border-top:1px solid #334139;padding-top:16px;margin-top:5px;color:#9faea4;font-size:12px;display:flex;justify-content:space-between}
+.section{padding:70px 0}.intro{display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;margin-bottom:34px}.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#6f7d73}.intro h2{font-size:clamp(30px,4vw,42px);line-height:1.06;letter-spacing:-.04em;margin:10px 0}.intro p{color:var(--muted);max-width:600px;margin:12px 0}
+.notice{display:flex;gap:13px;background:#e8eee5;border:1px solid #d6e0d4;padding:16px 18px;margin:20px 0 30px;border-radius:5px;color:#3e5144;font-size:14px}.notice strong{color:#1d3327}
+.progressbox{display:flex;align-items:center;gap:15px;background:var(--white);border:1px solid var(--line);padding:14px 17px;border-radius:5px;margin-bottom:20px}.progresslabel{font-size:13px;font-weight:800;white-space:nowrap}.track{height:7px;border-radius:8px;background:#e8ece5;flex:1;overflow:hidden}.fill{height:100%;width:0;background:#80bf47;transition:width .2s}.count{font-size:12px;color:var(--muted);white-space:nowrap}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px 23px}.cardhead{display:flex;align-items:center;gap:12px;margin-bottom:13px}.num{display:grid;place-items:center;background:#e8f1e2;color:#345727;font-weight:900;font-size:12px;width:29px;height:29px;border-radius:50%}.card h3{font-size:16px;margin:0;letter-spacing:-.01em}.item{display:flex;gap:11px;padding:10px 0;border-top:1px solid #edf0eb;color:#4e5d53;font-size:14px;cursor:pointer}.item input{appearance:none;flex:none;width:17px;height:17px;border:1.5px solid #aab6a9;border-radius:3px;margin:2px 0 0;cursor:pointer}.item input:checked{background:#70a83f;border-color:#70a83f;position:relative}.item input:checked:after{content:"✓";color:white;position:absolute;font-weight:900;top:-3px;left:2px}.item:has(input:checked) span{text-decoration:line-through;color:#8a978b}
+.action{margin-top:18px;padding:25px;background:#edf1e9;border-left:4px solid #83b84b;border-radius:3px}.action b{display:block;margin-bottom:5px}.action p{margin:0;color:#56635a;font-size:14px}
+.footercta{background:var(--deep);color:#f3f6ee;padding:62px 0}.cta-grid{display:flex;align-items:center;justify-content:space-between;gap:28px}.footercta h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.04em;line-height:1.04;margin:12px 0}.footercta p{color:#b5c1b8;margin:0;max-width:620px}.footercta .button{flex:none}.fine{background:#0b100e;color:#93a097;font-size:12px;padding:18px 0}.finein{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.hero-grid,.intro{grid-template-columns:1fr;gap:30px}.hero{padding:55px 0 60px}.hero:after{right:-260px;top:40px}.checklist{grid-template-columns:1fr}.cta-grid{align-items:flex-start;flex-direction:column}.topin span:last-child{display:none}.section{padding:50px 0}}
+@media print{.top,.hero,.intro,.notice,.progressbox,.footercta,.fine,.no-print{display:none!important}body{background:white;color:#111;font-size:11pt}.section{padding:0}.wrap{width:100%}.checklist{display:block}.card{break-inside:avoid;border:0;border-top:1px solid #bbb;border-radius:0;margin:0;padding:10px 2px}.card h3{font-size:12pt}.item{padding:4px 0;color:#111;font-size:10pt}.item input{appearance:none;border:1px solid #555;width:13px;height:13px}.cardhead{margin:0 0 4px}.num{background:white;border:1px solid #777;color:#111}.action{margin-top:10px;background:white;border:1px solid #aaa;padding:10px}.print-head{display:block!important}.print-head h1{font-size:24pt;margin:0 0 3px}.print-head p{margin:0 0 12px;color:#444}}
+.print-head{display:none}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap topin"><div class="brand">SHOPFLOOR <b>FIELD GUIDE</b></div><span>Practical operations • Issue 01</span></div></div>
+<header class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Free owner’s checklist · 10-minute walkthrough</div><h1>Catch the delay <em>before</em> it hits the schedule.</h1><p>A practical production delay prevention checklist for small manufacturers. Spot the warning signs across jobs, machines, materials, people, and handoffs—then make one clear next move.</p><a class="button" href="#checklist">Use the checklist <span aria-hidden="true">↓</span></a><div class="micro">No software required. Start with the next job on your schedule.</div></div>
+<div class="panel"><div class="panel-top"><span>Early warning board</span><span class="live">● LIVE SIGNALS</span></div><h2>Delays usually leave clues.</h2><div class="signal"><i class="dot"></i><span>A job is waiting on a drawing revision or approval.</span></div><div class="signal"><i class="dot"></i><span>A critical material has no confirmed arrival date.</span></div><div class="signal"><i class="dot"></i><span>A machine issue is known, but no owner or next check is set.</span></div><div class="panel-foot"><span>Find the gap early</span><span>→ Assign an action</span></div></div></div></header>
+<main id="checklist" class="section"><div class="wrap"><div class="print-head"><h1>Production Delay Prevention Checklist</h1><p>Walk through the next job due to ship. Mark anything that needs attention.</p></div><div class="intro"><div><div class="kicker">The 10-minute delay scan</div><h2>One job. Five places to look.</h2></div><div><p>Choose a job due in the next 1–2 weeks. Ask the people closest to the work. Check what is actually confirmed—not what everyone hopes will happen.</p><p>Tick each item you can verify. Any unticked item is a prompt to clarify, assign an owner, or set a check-in time.</p></div></div>
+<div class="notice"><span aria-hidden="true">↗</span><div><strong>Use this as a working tool.</strong> The checklist helps surface operational risks; it does not replace your safety procedures, quality system, or production planning process.</div></div>
+<div class="progressbox no-print"><span class="progresslabel">Walkthrough progress</span><div class="track"><div id="fill" class="fill"></div></div><span id="count" class="count">0 of 15 checked</span><button onclick="window.print()" style="border:0;background:none;color:#35552b;font-weight:800;cursor:pointer">Print / save PDF</button></div>
+<div class="checklist">
+<section class="card"><div class="cardhead"><span class="num">01</span><h3>Job readiness &amp; priorities</h3></div>
+<label class="item"><input type="checkbox"><span>Current work order shows the latest revision, quantity, and due date.</span></label>
+<label class="item"><input type="checkbox"><span>Drawings, specs, and customer approvals are complete and accessible.</span></label>
+<label class="item"><input type="checkbox"><span>Priority is clear when this job competes for people or equipment.</span></label></section>
+<section class="card"><div class="cardhead"><span class="num">02</span><h3>Materials &amp; outside processes</h3></div>
+<label class="item"><input type="checkbox"><span>Critical materials are in stock or have a confirmed delivery date.</span></label>
+<label class="item"><input type="checkbox"><span>Shortages, substitutions, and supplier risks have an owner and next check.</span></label>
+<label class="item"><input type="checkbox"><span>Outside services (heat treat, coating, tooling) fit the required schedule.</span></label></section>
+<section class="card"><div class="cardhead"><span class="num">03</span><h3>Machines, tools &amp; maintenance</h3></div>
+<label class="item"><input type="checkbox"><span>Required machine and tooling are available for the planned run.</span></label>
+<label class="item"><input type="checkbox"><span>Known faults or overdue maintenance have a decision and response plan.</span></label>
+<label class="item"><input type="checkbox"><span>Setup information and first-piece requirements are ready before the shift.</span></label></section>
+<section class="card"><div class="cardhead"><span class="num">04</span><h3>People, capacity &amp; handoffs</h3></div>
+<label class="item"><input type="checkbox"><span>Required skills and coverage are available for the planned operation.</span></label>
+<label class="item"><input type="checkbox"><span>Each shift knows the job status, next operation, and escalation contact.</span></label>
+<label class="item"><input type="checkbox"><span>Upstream and downstream steps have room to receive the work.</span></label></section>
+<section class="card"><div class="cardhead"><span class="num">05</span><h3>Quality, shipment &amp; response</h3></div>
+<label class="item"><input type="checkbox"><span>Inspection criteria, gauges, and required records are ready.</span></label>
+<label class="item"><input type="checkbox"><span>Packaging, labels, and pickup or carrier timing are confirmed.</span></label>
+<label class="item"><input type="checkbox"><span>There is a clear way to flag a miss early and update the customer.</span></label></section>
+<section class="card"><div class="cardhead"><span class="num">→</span><h3>Turn one warning into action</h3></div>
+<div class="action"><b>Write down the next move</b><p>Risk / missing confirmation: ___________________________<br>Owner: __________________ &nbsp; Check-in date/time: __________________<br>Escalate if: ______________________________________________</p></div>
+</section>
+</div>
+</div></main>
+<footer class="footercta"><div class="wrap cta-grid"><div><div class="eyebrow">Want fewer surprises?</div><h2>Make the warning visible<br>while there’s still time.</h2><p>Many delay signals already live in work orders, spreadsheets, emails, and maintenance notes. A focused automation can help surface them sooner—while your team stays in control of decisions.</p></div><a class="button" href="#checklist">Start the 10-minute scan <span aria-hidden="true">↗</span></a></div></footer>
+<div class="fine"><div class="wrap finein"><span>Shopfloor Field Guide · Production Delay Prevention</span><span>Free, interactive checklist for small manufacturers.</span></div></div>
+<script>
+const boxes=[...document.querySelectorAll('.item input')],fill=document.getElementById('fill'),count=document.getElementById('count');
+function update(){const n=boxes.filter(x=>x.checked).length;fill.style.width=(n/boxes.length*100)+'%';count.textContent=n+' of '+boxes.length+' checked'}
+boxes.forEach((b,i)=>{const k='delay-check-'+i;b.checked=localStorage.getItem(k)==='1';b.addEventListener('change',()=>{localStorage.setItem(k,b.checked?'1':'0');update()})});update();
+</script>
+</body></html>
+
+
